@@ -4,7 +4,11 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+
+# $env:JAVA_HOME = "C:\Program Files\Java\jdk-24"; .\mvnw.cmd spring-boot:run
+this above code is for the command to run the Spring Boot application using Maven Wrapper on Windows PowerShell. It sets the JAVA_HOME environment variable to the path of the JDK and then executes the Maven Wrapper command to start the Spring Boot application.
 ### STS ###
+
 .apt_generated
 .classpath
 .factorypath
